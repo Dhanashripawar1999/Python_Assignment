@@ -1,0 +1,7 @@
+import sys
+
+a=input("Please Enter a Number : ")
+
+print("Data Type:", type(a))
+print("Memory Address:", id(a))
+print("Size in Bytes:", sys.getsizeof(a))

@@ -1,0 +1,8 @@
+def message():
+    print("Hello, Welcome to Marvellous Infosystem.")
+
+result=message()
+
+print(result)    
+
+print(type(result))    
