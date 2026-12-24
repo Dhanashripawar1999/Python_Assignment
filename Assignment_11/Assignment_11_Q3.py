@@ -8,7 +8,7 @@ def Summation(num):
 
         num = num //10
         
-    # print (count)
+    
     return sum
      
 def main():
