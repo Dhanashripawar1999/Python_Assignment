@@ -9,7 +9,6 @@ def ReverseNo(num):
         
         num = num //10
         
-    # print (count)
     return reverseNo
      
 def main():
